@@ -5,6 +5,7 @@
 
 * [Using binary fields in Odoo (image storing)](http://learnopenerp.blogspot.com/2016/06/using-binary-fields-in-odoo.html)
 * [How to create a module from scratch "Odoo 12"](https://www.youtube.com/watch?v=PkzNBCvmZe8)
+* [How create module "Odoo 10"](https://www.cybrosys.com/blog/how-create-module-odoo)
 * [Building a Module (Odoo 12 documentation)](https://www.odoo.com/documentation/12.0/howtos/backend.html)
 * [How to reference a file in PyCharm](https://www.youtube.com/watch?v=4dh_yzgfXxE)
 * [Module Manifests (Odoo 12 documentation)](https://www.odoo.com/documentation/12.0/reference/module.html)
