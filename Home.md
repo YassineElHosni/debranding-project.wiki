@@ -12,6 +12,7 @@
 * [Method and decorator](https://odoo-new-api-guide-line.readthedocs.io/en/latest/decorator.html)
 * [Odoo Environment](https://odoo-new-api-guide-line.readthedocs.io/en/latest/environment.html)
 
+
 ## **General links (Odoo 12 documentation)** 🥇 
 
 1. [Howtos](https://www.odoo.com/documentation/12.0/howtos/)
